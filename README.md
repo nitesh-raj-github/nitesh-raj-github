@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/ai-banner.svg" width="100%" alt="Nitesh Raj - AI and Cloud Engineer"/>
+<img src="./Assets/ai-banner.svg" width="100%" alt="Nitesh Raj - AI and Cloud Engineer"/>
 
 # NITESH RAJ
 
