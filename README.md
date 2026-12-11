@@ -1,531 +1,191 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,40:111827,100:312E81&text=NITESH%20RAJ&fontSize=65&fontColor=00E5FF&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20CLOUD%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER&descSize=15&descAlignY=60&animation=fadeIn" width="100%"/>
+<img src="assets/ai-banner.svg" width="100%" alt="Nitesh Raj - AI and Cloud Engineer"/>
 
 # NITESH RAJ
 
-### AI Developer | Cloud & AI Engineer | Codex AI Engineer
+### AI ENGINEER · CLOUD ENGINEER · FULL STACK DEVELOPER
 
-**Building Intelligent Systems • Engineering the Future • Automating Ideas**
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=800&lines=Artificial+Intelligence+Engineer;Cloud+Computing+%26+AI;AI-Powered+Software+Development;Codex+AI+Engineering;Robotics+%26+Intelligent+Automation;Full+Stack+Software+Engineer"/>
+AI Systems | OpenAI Codex | Cloud Computing | Intelligent Automation
 
 <br/>
 
 <a href="https://github.com/nitesh-raj-github">
-<img src="https://img.shields.io/badge/GITHUB-020617?style=for-the-badge&logo=github&logoColor=00E5FF"/>
-</a>
-<a href="mailto:niteshrajsawan0@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-020617?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/nitesh-raj-0aa3a8241/">
-<img src="https://img.shields.io/badge/LINKEDIN-020617?style=for-the-badge&logo=linkedin&logoColor=00A8FF"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:niteshrajsawan0@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D9465F?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://portfolio-eta-rosy-a8jnlioprg.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-020617?style=for-the-badge&logo=vercel&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/Portfolio-Explore-6D5DFB?style=for-the-badge&logo=vercel"/>
 </a>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=nitesh-raj-github&style=for-the-badge&color=312E81&label=SYSTEM+VISITORS"/>
-
 </div>
 
 ---
 
-## 🤖 SYSTEM PROFILE
+## 01 / ABOUT ME
 
-> Initializing developer profile...
->
-> Identity: Nitesh Raj
->
-> Classification: AI & Software Engineer
->
-> Specialization: Artificial Intelligence | Cloud | Full Stack
->
-> Status: Continuously Building & Learning
+I'm **Nitesh Raj**, a Computer Science graduate interested in the intersection of Artificial Intelligence, cloud engineering, and software development.
 
-Hello! I'm **Nitesh Raj**, a Computer Science graduate passionate about Artificial Intelligence, Cloud Computing, AI-assisted software engineering, and modern application development.
+My focus is on building intelligent applications, exploring AI-powered development workflows, and engineering scalable software systems.
 
-I enjoy combining intelligent technologies with practical software engineering to create applications that solve real-world problems.
-
-My interests include AI-powered applications, intelligent automation, robotics, cloud infrastructure, and scalable software architecture.
-
-### 🎓 Education
-
-| Qualification | Details |
-|---|---|
-| Degree | B.Tech Computer Science |
-| University | Marwadi University |
-| Duration | 2022–2026 |
-| Location | India |
+- 🎓 B.Tech Computer Science — Marwadi University (2022–2026)
+- 🤖 Artificial Intelligence and AI-powered applications
+- ☁️ Cloud Computing and Microsoft Azure
+- 🧠 OpenAI Codex and AI-assisted engineering
+- 💻 Full Stack and Backend Development
+- ⚙️ Robotics and intelligent automation exploration
 
 ---
 
-## 🧠 CORE ENGINEERING DOMAINS
+## 02 / ENGINEERING DOMAINS
 
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-### 🤖 AI ENGINEERING
-
-AI Applications
-
-Intelligent Automation
-
-AI-Assisted Development
-
-Machine Learning Exploration
-
-</td>
-<td align="center" width="33%">
-
-### ☁️ CLOUD ENGINEERING
-
-Cloud Architecture
-
-Azure
-
-Deployment
-
-Scalable Infrastructure
-
-</td>
-<td align="center" width="33%">
-
-### ⚙️ ROBOTICS & AUTOMATION
-
-Robotics Exploration
-
-Intelligent Systems
-
-Automation Concepts
-
-Human-Machine Interaction
-
-</td>
-</tr>
-<tr>
-<td align="center" width="33%">
-
-### 💻 SOFTWARE ENGINEERING
-
-Full Stack Development
-
-System Architecture
-
-REST APIs
-
-Enterprise Applications
-
-</td>
-<td align="center" width="33%">
-
-### 🧬 CODEX AI ENGINEERING
-
-OpenAI Codex Workflows
-
-AI-Assisted Coding
-
-Code Generation
-
-Development Automation
-
-</td>
-<td align="center" width="33%">
-
-### 📱 APPLICATION DEVELOPMENT
-
-Android Development
-
-Modern Web Applications
-
-API Integration
-
-Database Engineering
-
-</td>
-</tr>
-</table>
-
-</div>
+| Domain | Focus |
+|:---|:---|
+| 🤖 AI Engineering | AI applications, intelligent workflows |
+| 🧠 Codex AI | AI-assisted coding, development automation |
+| ☁️ Cloud Engineering | Azure, infrastructure, deployment |
+| 💻 Full Stack | React, Next.js, ASP.NET Core |
+| ⚙️ Robotics | Intelligent systems and automation |
+| 📱 Mobile | Android, Kotlin, Java |
 
 ---
 
-## ⚡ TECHNOLOGY ARSENAL
+## 03 / TECHNOLOGY STACK
 
-### Artificial Intelligence & AI Development
+**Frontend**
 
-<p>
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-020617?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenAI%20Codex-020617?style=for-the-badge&logo=openai&logoColor=00E5FF"/>
-<img src="https://img.shields.io/badge/AI%20Automation-020617?style=for-the-badge&logo=probot&logoColor=00E5FF"/>
-</p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind" />
 
-### Cloud & Infrastructure
+**Backend**
 
-<p>
-<img src="https://skillicons.dev/icons?i=azure,docker,github,git"/>
-</p>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,java" />
 
-### Frontend Engineering
+**AI & Cloud**
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind"/>
-</p>
+<img src="https://skillicons.dev/icons?i=azure,docker,github,git" />
 
-### Backend Engineering
+**Database**
 
-<p>
-<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,java"/>
-</p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
 
-### Android & Mobile
+**Mobile & Tools**
 
-<p>
-<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java"/>
-</p>
-
-### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres"/>
-</p>
-
-### Development Environment
-
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,figma,github,git,docker"/>
-</p>
+<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,vscode,visualstudio,figma" />
 
 ---
 
-## 🧬 AI ENGINEERING ECOSYSTEM
-
-<div align="center">
+## 04 / AI ENGINEERING
 
 ```text
-                   ARTIFICIAL INTELLIGENCE
-                              |
-             ┌────────────────┼────────────────┐
-             |                |                |
-         AI MODELS       AI AUTOMATION      AI CODING
-             |                |                |
-       Intelligent       Automated         OpenAI Codex
-       Applications      Workflows          AI-Assisted Dev
-             |                |                |
-             └────────────────┼────────────────┘
-                              |
-                       CLOUD COMPUTING
-                              |
-                    ┌─────────┴─────────┐
-                    |                   |
-                CLOUD APPS         INFRASTRUCTURE
-                    |                   |
-                 AZURE               DOCKER
-                    |                   |
-                    └─────────┬─────────┘
-                              |
-                      SOFTWARE SYSTEMS
-                              |
-                  WEB • MOBILE • ENTERPRISE
+                 INTELLIGENT SYSTEMS
+
+                       AI CORE
+                          |
+          ┌───────────────┼───────────────┐
+          |               |               |
+       AI MODELS       AI AGENTS       CODEX AI
+          |               |               |
+       AI APPS         AUTOMATION     CODE WORKFLOWS
+          |               |               |
+          └───────────────┼───────────────┘
+                          |
+                    CLOUD LAYER
+                          |
+                  AZURE / DOCKER
+                          |
+                    APPLICATIONS
+                          |
+               WEB / MOBILE / ENTERPRISE
 ```
 
-</div>
+---
+
+## 05 / SELECTED PROJECTS
+
+| Project | Description |
+|:---|:---|
+| 🏪 Store ERP | Inventory, billing and retail management |
+| 🎓 School ERP | Student, attendance and academic management |
+| 👥 CampusConnect | Campus community platform |
+| ❤️ Skyreti Drop | Blood donation and emergency assistance app |
+| 💼 SmartHirePro | HR and recruitment platform |
+| 🤖 AI Experiments | AI-assisted development and automation |
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 06 / GITHUB PERFORMANCE
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="https://github-readme-stats.vercel.app/api?username=nitesh-raj-github&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF" width="100%"/>
 
-### 🧠 AI-Powered Applications
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitesh-raj-github&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00E5FF" width="75%"/>
 
-Exploring intelligent applications and AI-assisted software solutions.
-
-- AI integration
-- Intelligent workflows
-- Automation
-- Smart application experiences
-
-</td>
-<td width="50%" valign="top">
-
-### ☁️ Cloud Applications
-
-Modern applications designed around cloud infrastructure.
-
-- Cloud deployment
-- Application hosting
-- Scalable backend systems
-- API integration
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏪 Store Management ERP
-
-Retail management software concept.
-
-- Inventory management
-- Billing
-- Sales analytics
-- Business operations
-
-</td>
-<td width="50%" valign="top">
-
-### 🎓 School ERP
-
-Education management software concept.
-
-- Student management
-- Attendance
-- Examinations
-- Fee management
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📱 Skyreti Drop
-
-Blood donation and emergency assistance application concept.
-
-- Donor discovery
-- Blood donation
-- Emergency assistance
-- Android application
-
-</td>
-<td width="50%" valign="top">
-
-### 👥 CampusConnect
-
-A campus community and student interaction platform.
-
-- Student connections
-- Community interaction
-- Information sharing
-- Digital engagement
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💼 SmartHirePro
-
-HR and recruitment platform concept.
-
-- Candidate management
-- Recruitment workflows
-- Job management
-- HR automation
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ Automation Experiments
-
-Exploring software automation and AI-assisted development.
-
-- Development workflows
-- Code assistance
-- Task automation
-- Productivity tools
-
-</td>
-</tr>
-</table>
+<img src="https://streak-stats.demolab.com?user=nitesh-raj-github&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00E5FF&fire=7C3AED&currStreakLabel=00E5FF" width="100%"/>
 
 </div>
 
 ---
 
-## ☁️ CLOUD & AI ARCHITECTURE
+## 07 / CURRENT EXPLORATION
 
-<div align="center">
+- Artificial Intelligence
+- OpenAI Codex Engineering
+- Cloud AI Architecture
+- Intelligent Automation
+- Robotics and autonomous systems
+- Enterprise Software Architecture
+- Scalable Cloud Applications
+
+---
+
+## 08 / ENGINEERING PRINCIPLES
 
 ```text
-                 INTELLIGENT APPLICATIONS
-                            |
-                     APPLICATION LAYER
-                            |
-                ┌───────────┴───────────┐
-                |                      |
-           WEB CLIENTS             MOBILE APPS
-                |                      |
-                └───────────┬──────────┘
-                            |
-                       BACKEND APIs
-                            |
-                  ┌─────────┴─────────┐
-                  |                   |
-              AI SERVICES        BUSINESS LOGIC
-                  |                   |
-              AI WORKFLOWS       DATABASE LAYER
-                  |                   |
-                  └─────────┬─────────┘
-                            |
-                     CLOUD PLATFORM
-                            |
-                       AZURE CLOUD
-                            |
-                   DEPLOYMENT & SCALING
+01  INTELLIGENCE     Build smarter systems.
+02  ARCHITECTURE     Design for scalability.
+03  AUTOMATION       Eliminate repetitive work.
+04  SECURITY         Protect systems and data.
+05  PERFORMANCE      Optimize every layer.
+06  INNOVATION       Explore what comes next.
 ```
 
-</div>
+---
+
+## 09 / EDUCATION
+
+**Marwadi University**
+
+Bachelor of Technology — Computer Science
+
+2022 — 2026
 
 ---
 
-## 📊 GITHUB ANALYTICS
+## 10 / CONNECT
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nitesh-raj-github&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+### LET'S ENGINEER THE FUTURE.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitesh-raj-github&layout=compact&theme=tokyonight&hide_border=true"/>
+Open to software engineering, AI, cloud, and development opportunities in India and internationally.
 
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=nitesh-raj-github&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## 📡 CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nitesh-raj-github&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-</div>
-
----
-
-## 🏆 GITHUB ACHIEVEMENTS
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=nitesh-raj-github&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%"/>
-
-</div>
-
----
-
-## 🐍 CONTRIBUTION SNAKE
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/nitesh-raj-github/nitesh-raj-github/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
----
-
-## 🔬 CURRENT RESEARCH & LEARNING
-
-- Artificial Intelligence and intelligent applications
-- OpenAI Codex and AI-assisted software engineering
-- Cloud AI architecture
-- Microsoft Azure and cloud infrastructure
-- Robotics and intelligent automation
-- Modern application architecture
-- Enterprise software development
-- System design and scalability
-
----
-
-## 🧪 ENGINEERING MINDSET
-
-<div align="center">
-
-| Engineering Principle | Objective |
-|---|---|
-| 🤖 AI First | Build intelligent solutions |
-| ☁️ Cloud Native | Design scalable applications |
-| ⚙️ Automation | Reduce repetitive work |
-| 🔐 Security | Develop secure systems |
-| 🚀 Performance | Optimize application efficiency |
-| 🧠 Innovation | Explore emerging technologies |
-
-</div>
-
----
-
-## 🌍 OPEN TO OPPORTUNITIES
-
-I'm interested in opportunities and collaborations in:
-
-- AI Engineering
-- Cloud Engineering
-- Full Stack Development
-- Software Engineering
-- AI-Powered Application Development
-- Backend Engineering
-- Automation and Intelligent Systems
-
-**Open to opportunities in India and internationally.**
-
----
-
-## 🤝 CONNECT WITH ME
-
-<div align="center">
-
-### LET'S BUILD THE FUTURE TOGETHER.
-
-Have an interesting AI project, software opportunity, or collaboration idea?
-
-Let's connect.
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D9465F?style=for-the-badge&logo=gmail)](mailto:niteshrajsawan0@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nitesh-raj-0aa3a8241/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6D5DFB?style=for-the-badge&logo=vercel)](https://portfolio-eta-rosy-a8jnlioprg.vercel.app/)
 
 <br/>
 
-<a href="mailto:niteshrajsawan0@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+**NITESH RAJ**
 
-<a href="https://www.linkedin.com/in/nitesh-raj-0aa3a8241/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+AI ENGINEERING · CLOUD COMPUTING · SOFTWARE DEVELOPMENT
 
-<a href="https://github.com/nitesh-raj-github">
-<img src="https://img.shields.io/badge/GITHUB-Follow-18181B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://portfolio-eta-rosy-a8jnlioprg.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-Explore-312E81?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-## THE FUTURE IS INTELLIGENT.
-
-### THINK • ENGINEER • AUTOMATE • INNOVATE
-
-*"Building technology that makes tomorrow smarter."*
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence;Cloud+Engineering;Robotics+Exploration;Software+Innovation;Never+Stop+Building"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:172554,100:020617&height=140&section=footer" width="100%"/>
-
-**NITESH RAJ | AI & CLOUD ENGINEER**
+*"Build intelligent. Think beyond. Engineer the future."*
 
 </div>
