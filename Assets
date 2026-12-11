@@ -1,0 +1,51 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="55%" stop-color="#101B36"/>
+      <stop offset="100%" stop-color="#21134B"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#4F7FA8" stroke-opacity=".15"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+
+  <g fill="none" stroke="#00E5FF" stroke-opacity=".5" stroke-width="2">
+    <path d="M780 80H900V125H1040"/>
+    <path d="M820 260H930V220H1120"/>
+    <path d="M910 55V95H1100"/>
+    <path d="M850 310H970V275H1140"/>
+    <circle cx="780" cy="80" r="5" fill="#00E5FF"/>
+    <circle cx="1040" cy="125" r="5" fill="#00E5FF"/>
+    <circle cx="820" cy="260" r="5" fill="#A78BFA"/>
+    <circle cx="1120" cy="220" r="5" fill="#A78BFA"/>
+  </g>
+
+  <g transform="translate(930 175)" fill="none" stroke="url(#neon)" stroke-width="3">
+    <circle r="95" opacity=".25"/>
+    <circle r="70" opacity=".45"/>
+    <circle r="44" opacity=".8"/>
+    <path d="M-24 -10L0 -30L24 -10L20 20L0 35L-20 20Z"/>
+    <circle r="9" fill="#00E5FF"/>
+    <path d="M-70 0H-42M42 0H70M0 -70V-43M0 43V70"/>
+  </g>
+
+  <text x="72" y="145" fill="#FFFFFF" font-size="65" font-family="Arial, sans-serif" font-weight="bold" letter-spacing="5">NITESH RAJ</text>
+
+  <text x="76" y="195" fill="#67E8F9" font-size="25" font-family="Arial, sans-serif" letter-spacing="4">AI &amp; CLOUD ENGINEER</text>
+
+  <text x="76" y="244" fill="#CBD5E1" font-size="17" font-family="Arial, sans-serif" letter-spacing="2">ARTIFICIAL INTELLIGENCE  /  CODEX AI</text>
+
+  <text x="76" y="274" fill="#CBD5E1" font-size="17" font-family="Arial, sans-serif" letter-spacing="2">CLOUD COMPUTING  /  SOFTWARE ENGINEERING</text>
+
+  <rect x="76" y="305" width="270" height="3" rx="2" fill="url(#neon)"/>
+  <text x="365" y="311" fill="#64748B" font-size="12" font-family="Arial, sans-serif" letter-spacing="3">ENGINEERING THE FUTURE</text>
+</svg>
