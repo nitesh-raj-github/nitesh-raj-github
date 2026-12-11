@@ -1,502 +1,477 @@
+
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:09090B,50:172554,100:2563EB&text=NITESH%20RAJ&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER&descAlignY=58&animation=fadeIn" width="100%"/>
 
 # Nitesh Raj
 
-### Founder & Full Stack Developer at Skyreti
+### Full Stack Developer | Software Engineer
 
-Building modern software for businesses, education, and people.
+**Computer Science Graduate · Marwadi University · 2026**
 
-<br>
+Building modern applications, scalable software solutions, and meaningful digital experiences.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=SF+Mono&weight=500&size=22&duration=3500&pause=1200&color=FFFFFF&center=true&vCenter=true&width=900&lines=Founder+of+Skyreti;Full+Stack+Developer;React+•+ASP.NET+Core+•+Android;Building+Enterprise+Software;Always+Learning+Something+New"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;Computer+Science+Graduate;React+%7C+ASP.NET+Core+%7C+Android;Building+Modern+Web+Applications;Exploring+AI+and+Cloud+Computing;Always+Learning+Something+New"/>
 
-<br>
+<br/>
 
 <a href="https://github.com/nitesh-raj-github">
-    <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="mailto:niteshrajsawan0@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/nitesh-raj-0aa3a8241/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://portfolio-eta-rosy-a8jnlioprg.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<br/><br/>
 
-<a href="YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="YOUR_PORTFOLIO">
-    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=nitesh-raj-github&label=Profile%20Views&color=111111&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=nitesh-raj-github&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-# About
+## 👨‍💻 About Me
 
-```typescript
+Hello! I'm **Nitesh Raj**, a Full Stack Developer and Computer Science graduate from India.
+
+I completed my **Bachelor of Technology (B.Tech) in Computer Science at Marwadi University (2022–2026).**
+
+I'm passionate about software development, modern web technologies, application architecture, and building practical solutions to real-world problems.
+
+I enjoy transforming ideas into functional applications, exploring emerging technologies, and continuously improving my engineering skills.
+
+- 🎓 B.Tech Computer Science — Marwadi University (2022–2026)
+- 💻 Interested in Full Stack Development and Software Engineering
+- 🚀 Building web applications and enterprise software projects
+- 🧠 Exploring Artificial Intelligence and Cloud Computing
+- 📱 Interested in Android and cross-platform development
+- 🌍 Open to software engineering opportunities and collaborations
+
+```javascript
 const nitesh = {
-  name: "Nitesh Raj",
-  role: "Founder & Full Stack Developer",
-  company: "Skyreti",
-  education: "B.Tech Computer Engineering",
-  university: "Marwadi University",
-  location: "India",
+    name: "Nitesh Raj",
+    role: "Full Stack Developer",
+    education: {
+        degree: "B.Tech Computer Science",
+        university: "Marwadi University",
+        duration: "2022 - 2026"
+    },
+    location: "India",
 
-  currentlyBuilding: [
-    "Skyreti Website",
-    "Store Management System",
-    "School ERP",
-    "CampusConnect",
-    "Enterprise Software"
-  ],
+    technologies: [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "ASP.NET Core",
+        "C#",
+        "Node.js",
+        "Java",
+        "Kotlin",
+        "Android"
+    ],
 
-  interests: [
-    "System Design",
-    "Artificial Intelligence",
-    "Cloud Computing",
-    "Android Development",
-    "Modern Web Applications"
-  ],
+    interests: [
+        "Software Engineering",
+        "System Design",
+        "Artificial Intelligence",
+        "Cloud Computing",
+        "Enterprise Applications"
+    ],
 
-  philosophy: "Keep things simple. Build things that matter."
+    philosophy: "Think. Build. Improve. Repeat."
 };
 
 export default nitesh;
 ```
----
-
-# Current Focus
-
-```text
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-Building Skyreti
-
-Enterprise Software
-
-School ERP Platform
-
-Retail Management System
-
-Artificial Intelligence
-
-Modern User Experience
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-```
 
 ---
 
-# Technology Stack
+## 🎓 Education
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,nodejs,express,dotnet,cs,java,kotlin,androidstudio,mongodb,mysql,postgres,docker,git,github,azure,vscode,figma"/>
+### Marwadi University
+
+**Bachelor of Technology — Computer Science**
+
+<img src="https://img.shields.io/badge/Degree-B.Tech-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Branch-Computer%20Science-18181B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Duration-2022--2026-16A34A?style=for-the-badge"/>
 
 </div>
 
 ---
 
-# Architecture
+## 🛠️ Technical Skills
 
-```text
+### Frontend Development
 
-                          Skyreti
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind"/>
+</p>
 
-                              │
+### Backend Development
 
-        ┌─────────────────────┼─────────────────────┐
+<p>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,java"/>
+</p>
 
-        │                     │                     │
+### Mobile Development
 
-   Enterprise            Education             Mobile
+<p>
+<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java"/>
+</p>
 
-      Software                ERP           Applications
+### Database Technologies
 
-        │                     │                     │
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres"/>
+</p>
 
-   React • .NET         ASP.NET Core         Android
+### Cloud & Development Tools
 
-        │                     │                     │
-
-      Azure              SQL Database          Cloud
-
-```
-
----
-
-# Engineering Principles
-
-> Design with intention.
-
-> Build with simplicity.
-
-> Write clean, maintainable code.
-
-> Focus on performance and scalability.
-
-> Never stop learning.
+<p>
+<img src="https://skillicons.dev/icons?i=azure,docker,git,github,vscode,visualstudio,figma"/>
+</p>
 
 ---
 
-# Languages & Tools
+## 💻 Technology Stack
 
 | Category | Technologies |
-|----------|--------------|
-| Frontend | React • Next.js • TypeScript • JavaScript |
-| Backend | ASP.NET Core • Node.js • Express |
-| Mobile | Android • Kotlin • Java |
-| Database | MongoDB • MySQL • PostgreSQL |
-| Cloud | Azure |
-| Tools | Git • GitHub • Docker • VS Code • Figma |
+|:---|:---|
+| Frontend | React, Next.js, TypeScript, JavaScript |
+| Backend | ASP.NET Core, C#, Node.js, Express |
+| Mobile | Android, Kotlin, Java |
+| Database | MongoDB, MySQL, PostgreSQL |
+| Cloud | Microsoft Azure |
+| Tools | Git, GitHub, Docker, VS Code, Figma |
 
 ---
 
-<div align="center">
-
-### Building software that creates real value.
-
-*"Technology should feel effortless."*
-
-</div>
-
----
-
-# Featured Projects
+## 🚀 Featured Projects
 
 <div align="center">
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚀 Skyreti
+### 🏪 Store Management ERP
 
-Modern software company building enterprise solutions for education, retail and business.
+A retail management application focused on simplifying daily business operations.
 
-**Tech Stack**
+**Key Features**
+- Inventory Management
+- Billing System
+- Sales Dashboard
+- Business Analytics
 
-React • ASP.NET Core • Azure • MongoDB
+**Technologies:** React, ASP.NET Core, Database
 
 </td>
+<td width="50%" valign="top">
 
-<td width="50%">
+### 🎓 School ERP
 
-### 🏪 Store ERP
+An education management platform designed to organize academic and administrative activities.
 
-Inventory Management
+**Key Features**
+- Student Management
+- Attendance Tracking
+- Examination Management
+- Fee Management
 
-Billing System
-
-Sales Dashboard
-
-Analytics
+**Technologies:** React, ASP.NET Core, SQL
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
-
-### 🎓 School ERP
-
-Student Management
-
-Attendance
-
-Examinations
-
-Fee Management
-
-</td>
-
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📱 Skyreti Drop
 
-Blood Donation
+An Android application concept focused on blood donation and emergency assistance.
 
-Emergency Services
+**Key Features**
+- Blood Donor Discovery
+- Emergency Assistance
+- Donation Information
+- User Interaction
 
-Women Safety
+**Technologies:** Android, Java/Kotlin
 
-Android Application
+</td>
+<td width="50%" valign="top">
+
+### 👥 CampusConnect
+
+A community interaction platform designed around campus communication and student engagement.
+
+**Key Features**
+- Community Interaction
+- Student Connections
+- Information Sharing
+- Campus Engagement
+
+**Technologies:** React, Backend APIs, Database
 
 </td>
 </tr>
 
+<tr>
+<td width="50%" valign="top">
+
+### 💼 SmartHirePro
+
+An HR and recruitment platform concept focused on streamlining hiring workflows.
+
+**Key Features**
+- Candidate Management
+- Recruitment Workflow
+- Job Management
+- HR Operations
+
+**Technologies:** Web Technologies, Backend APIs
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 Web Development Projects
+
+A collection of experiments and applications built while exploring modern web development.
+
+**Focus Areas**
+- Responsive Interfaces
+- API Integration
+- Application Architecture
+- User Experience
+
+**Technologies:** React, JavaScript, TypeScript
+
+</td>
+</tr>
 </table>
 
 </div>
 
+> Project descriptions are based on the project concepts. Add repository links and update features and technologies to match the actual implementations.
+
 ---
 
-# Current Development
+## 🏗️ Software Architecture
 
 ```text
-Skyreti Website                  ████████████████████ 100%
-
-Store Management ERP             █████████████████░░ 85%
-
-School ERP                       ███████████████░░░░ 75%
-
-CampusConnect                    ████████████░░░░░░ 60%
-
-Artificial Intelligence          ██████████░░░░░░░░ 50%
-
-Cloud Infrastructure             ████████░░░░░░░░░░ 40%
+                    APPLICATION ECOSYSTEM
+                              |
+              ┌───────────────┼───────────────┐
+              |               |               |
+          FRONTEND         BACKEND          MOBILE
+              |               |               |
+         React / Next     ASP.NET Core      Android
+              |               |               |
+         Components       REST APIs        Kotlin
+              |               |               |
+              └───────────────┼───────────────┘
+                              |
+                         DATA LAYER
+                              |
+                  ┌───────────┴───────────┐
+                  |                       |
+                SQL                     NoSQL
+                  |                       |
+             PostgreSQL               MongoDB
+                  |                       |
+                  └───────────┬───────────┘
+                              |
+                       CLOUD SERVICES
+                              |
+                            AZURE
 ```
 
 ---
 
-# GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nitesh-raj-github&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitesh-raj-github&layout=compact&theme=github_dark&hide_border=true"/>
-
-</p>
----
-# GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=nitesh-raj-github&theme=github-dark-blue&hide_border=true"/>
-
-</p>
-
-# Activity Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nitesh-raj-github&theme=github-dark&hide_border=true"/>
-
-</p>
-
----
-
-# GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=nitesh-raj-github&theme=algolia&column=4&margin-w=15&margin-h=15"/>
-
-</p>
----
-
-# Engineering Workflow
-
-```text
-               Idea
-                │
-                ▼
-        Research & Planning
-                │
-                ▼
-       System Architecture
-                │
-                ▼
-      Frontend Development
-                │
-                ▼
-       Backend Development
-                │
-                ▼
-        Database Design
-                │
-                ▼
-          API Integration
-                │
-                ▼
-             Testing
-                │
-                ▼
-           Deployment
-                │
-                ▼
-        Continuous Updates
-```
-
----
-
-# Areas of Interest
+## 📊 GitHub Statistics
 
 <div align="center">
 
-| Software Engineering | Business |
-|----------------------|----------|
-| Enterprise Software | Product Development |
-| System Design | Startup Growth |
-| Artificial Intelligence | Digital Transformation |
-| Cloud Computing | Education Technology |
-| Mobile Development | Business Automation |
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nitesh-raj-github&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitesh-raj-github&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=nitesh-raj-github&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-# Tech Philosophy
-
-```text
-✓ Clean Architecture
-
-✓ Scalable Systems
-
-✓ Secure by Design
-
-✓ Performance First
-
-✓ User Experience Matters
-
-✓ Continuous Improvement
-```
-
----
-
-# Repository Highlights
-
-| Repository | Description |
-|------------|-------------|
-| 🚀 Skyreti | Official Company Website |
-| 🏪 Store ERP | Billing & Inventory System |
-| 🎓 School ERP | Education Management Platform |
-| 👥 CampusConnect | Community Interaction Platform |
-| ❤️ Skyreti Drop | Android Blood Donation App |
-| 💼 SmartHirePro | HR & Recruitment Platform |
-
----
+## 📈 Contribution Activity
 
 <div align="center">
 
-### Building software that is reliable, scalable, and meaningful.
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nitesh-raj-github&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
 ---
 
-# Let's Connect
+## 🏆 GitHub Achievements
 
 <div align="center">
 
-<p>
-I'm always interested in collaborating on meaningful software projects,
-open-source contributions, and innovative ideas.
-</p>
+<img src="https://github-profile-trophy.vercel.app/?username=nitesh-raj-github&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%"/>
 
-<br>
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/nitesh-raj-github/nitesh-raj-github/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+## 🧠 Currently Exploring
+
+- Artificial Intelligence and AI-powered applications
+- Advanced System Design
+- Cloud Computing and Microsoft Azure
+- Enterprise Application Architecture
+- Modern SaaS Development
+- Database Optimization
+- Application Security
+- Software Performance
+
+---
+
+## ⚡ Engineering Principles
+
+<div align="center">
+
+| Principle | Description |
+|:---|:---|
+| 🧩 Clean Architecture | Maintainable and organized code |
+| ⚡ Performance | Efficient applications |
+| 🔐 Security | Secure application design |
+| 📈 Scalability | Systems ready for growth |
+| 🎨 User Experience | Intuitive interfaces |
+| ♻️ Improvement | Continuous learning |
+
+</div>
+
+---
+
+## 🎯 Development Workflow
+
+```text
+           IDEA
+            |
+            ▼
+     RESEARCH & PLANNING
+            |
+            ▼
+    SYSTEM ARCHITECTURE
+            |
+            ▼
+   FRONTEND DEVELOPMENT
+            |
+            ▼
+   BACKEND DEVELOPMENT
+            |
+            ▼
+      DATABASE DESIGN
+            |
+            ▼
+      API INTEGRATION
+            |
+            ▼
+          TESTING
+            |
+            ▼
+        DEPLOYMENT
+            |
+            ▼
+    CONTINUOUS IMPROVEMENT
+```
+
+---
+
+## 🌍 Open to Opportunities
+
+I'm interested in connecting with developers, engineering teams, recruiters, and people working on innovative technology products.
+
+I'm particularly interested in opportunities involving:
+
+- Full Stack Development
+- Software Engineering
+- Backend Development
+- React Development
+- ASP.NET Core Development
+- Cloud and Enterprise Applications
+
+**I'm open to software engineering opportunities in India and internationally.**
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+### Have an Interesting Project or Opportunity?
+
+I'm always happy to connect, exchange ideas, and collaborate on meaningful software projects.
+
+<br/>
+
+<a href="mailto:niteshrajsawan0@gmail.com">
+<img src="https://img.shields.io/badge/Email-niteshrajsawan0%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
 
 <a href="https://github.com/nitesh-raj-github">
-<img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-18181B?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/nitesh-raj-0aa3a8241/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://YOUR_PORTFOLIO">
-<img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
+<a href="https://portfolio-eta-rosy-a8jnlioprg.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=vercel"/>
 </a>
 
 </div>
 
 ---
 
-# Open Source
-
-I enjoy creating software that solves real-world problems.
-
-Current interests include:
-
-- Enterprise Software
-- Artificial Intelligence
-- School ERP Systems
-- Retail Management
-- Android Development
-- Cloud Infrastructure
-- Modern Web Applications
-
----
-
-# Development Philosophy
-
-```text
-Think.
-
-Design.
-
-Build.
-
-Improve.
-
-Repeat.
-```
-
----
-
-# Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/nitesh-raj-github/nitesh-raj-github/output/github-contribution-grid-snake.svg"/>
-
-</p>
-
----
-
-# GitHub Metrics
+## 💭 Developer Philosophy
 
 <div align="center">
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nitesh-raj-github&theme=github_dark)
+### THINK → DESIGN → DEVELOP → DEPLOY → IMPROVE
 
-</div>
+> "Great software doesn't just solve problems. It creates possibilities."
 
----
+**Keep Learning. Keep Building. Keep Growing.**
 
-# Daily Reminder
+<br/>
 
-```text
-Write cleaner code than yesterday.
-
-Learn one new thing.
-
-Build products people love.
-
-Never stop improving.
-```
-
----
-
-# Favorite Quote
-
-<div align="center">
-
-> **"Technology is at its best when it empowers people."**
-
-</div>
-
----
-
-# Thank You
-
-<div align="center">
-
-Thank you for visiting my profile.
-
-If you find one of my projects useful, consider giving it a ⭐.
-
-Every contribution and every star motivates me to build better software.
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=17&duration=3500&pause=1200&color=60A5FA&center=true&vCenter=true&width=550&lines=Code+with+Purpose;Build+with+Passion;Learn+Every+Day;Create+Something+Meaningful"/>
 
 </div>
 
@@ -504,36 +479,12 @@ Every contribution and every star motivates me to build better software.
 
 <div align="center">
 
-## NITESH RAJ
+### THANK YOU FOR VISITING MY PROFILE!
 
-```text
-███╗   ██╗██╗████████╗███████╗███████╗██╗  ██╗
-████╗  ██║██║╚══██╔══╝██╔════╝██╔════╝██║  ██║
-██╔██╗ ██║██║   ██║   █████╗  ███████╗███████║
-██║╚██╗██║██║   ██║   ██╔══╝  ╚════██║██╔══██║
-██║ ╚████║██║   ██║   ███████╗███████║██║  ██║
-╚═╝  ╚═══╝╚═╝   ╚═╝   ╚══════╝╚══════╝╚═╝  ╚═╝
+If you find my projects interesting, consider giving them a ⭐.
 
-██████╗  █████╗      ██╗
-██╔══██╗██╔══██╗     ██║
-██████╔╝███████║     ██║
-██╔══██╗██╔══██║██   ██║
-██║  ██║██║  ██║╚█████╔╝
-╚═╝  ╚═╝╚═╝  ╚═╝ ╚════╝
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:09090B&height=130&section=footer" width="100%"/>
 
-### Full Stack Developer
-
-Founder • Skyreti
-
-Building software with purpose.
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:444444&height=120&section=footer"/>
+**Nitesh Raj** · Full Stack Developer · Computer Science Graduate
 
 </div>
